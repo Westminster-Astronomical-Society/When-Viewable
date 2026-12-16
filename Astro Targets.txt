@@ -1,0 +1,35 @@
+# Astro Targets example list. Replace these with your own targets.
+# One object per line:  name, notes
+# The name is everything before the first comma and is looked up online
+# (catalog names, the Moon, planets, or RA/Dec like 05 34 31 +22 00 52).
+# Everything after the first comma is notes, shown as written. Notes are optional.
+# Lines starting with # are comments; blank lines are skipped.
+
+# Autumn and winter
+M31, Andromeda Galaxy - needs a wide field
+M33, Triangulum Galaxy - face-on spiral
+NGC 7000, North America Nebula - Ha
+M45, Pleiades - reflection nebulosity, go deep
+M42, Orion Nebula - short exposures for the core
+M1, Crab Nebula - supernova remnant
+NGC 2244, Rosette Nebula - narrowband
+IC 434, Horsehead Nebula
+
+# Spring
+M81, Bode's Galaxy - frame with M82
+M51, Whirlpool Galaxy
+M101, Pinwheel Galaxy
+M104, Sombrero Galaxy - stays low from mid-northern latitudes
+
+# Summer
+M13, Great Hercules Cluster
+M57, Ring Nebula - small; long focal length
+M27, Dumbbell Nebula
+M8, Lagoon Nebula
+M16, Eagle Nebula - Pillars of Creation
+NGC 6960, Western Veil Nebula - OIII and Ha
+
+# Solar system and coordinates
+Jupiter
+Saturn
+05 34 31 +22 00 52, The Crab again, typed as RA and Dec
