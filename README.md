@@ -60,3 +60,21 @@ The program is one C++ file using only the Win32 API. With MinGW-w64 g++:
 ```
 g++ -std=c++17 -O2 -static -mwindows sky_planner.cpp -lwinhttp -lcomctl32 -lgdi32 -lcomdlg32 -o "Astro Targets.exe"
 ```
+
+## Qt6 build on Linux
+
+Install a C++17 compiler, CMake, Qt 6 Widgets development files and libcurl development files. For example, on Debian or Ubuntu:
+
+```
+sudo apt install build-essential cmake qt6-base-dev libcurl4-openssl-dev
+```
+
+Build and run:
+
+```
+cmake -S . -B build
+cmake --build build
+./build/astro-targets
+```
+
+The example `Astro Targets.txt` file is copied into the build directory. The Linux application stores settings and cached lookups in the user's Qt application configuration directory as `SkyPlanner.ini`.
